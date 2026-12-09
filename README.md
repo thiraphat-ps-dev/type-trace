@@ -2,6 +2,8 @@
 
 Paste a long TypeScript error and read it from the other end: the root cause first, the property path that leads to it, and long types folded down until you ask for them.
 
+**Live:** https://thiraphat-ps-dev.github.io/type-trace/
+
 One HTML file. No build step, no dependencies, no network requests.
 
 ## What it does
